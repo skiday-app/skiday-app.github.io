@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giro di Skiday</title>
+<style>
+ body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 32px 22px; background: #0b1220; color: #eef2f7; line-height: 1.45; }
+ h1 { font-size: 26px; margin: 0 0 8px; }
+ p { color: #b8c2d0; }
+ a.btn { display: block; text-align: center; background: #2f7cf6; color: #fff; text-decoration: none; padding: 14px; border-radius: 12px; font-weight: 600; margin: 22px 0 12px; }
+</style>
+</head>
+<body>
+<h1>Un amico ti ha mandato un giro sulla neve</h1>
+<p>Se hai Skiday sull'iPhone, il giro si apre nell'app.</p>
+<a class="btn" id="apri" href="#">Apri in Skiday</a>
+<p>Non hai Skiday? Per ora è in prova su TestFlight: chiedi l'invito a chi ti ha mandato il giro.</p>
+<script>
+  var q = location.search || "";
+  var link = "skiday://giro" + q;
+  document.getElementById("apri").href = link;
+</script>
+</body>
+</html>
