@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["G2J73PR87A.it.collodo.AppNeve"], "components": [ { "/": "/giro*" } ] }
+    ]
+  }
+}
